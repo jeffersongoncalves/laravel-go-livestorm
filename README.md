@@ -2,6 +2,10 @@
 
 # Laravel Go Livestorm
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-livestorm?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-livestorm/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-livestorm/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-livestorm/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-livestorm?style=flat-square)](LICENSE.md)
+
 [Livestorm](https://developers.livestorm.co) API v1 client for [Laravel for Go](https://go.laravel.com): organization, events, sessions, registrations, people, chat messages, questions, recordings and webhooks (JSON:API).
 
 Go port of [jeffersongoncalves/laravel-livestorm](https://github.com/jeffersongoncalves/laravel-livestorm).
